@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anilist - behind banner
 // @namespace    http://tampermonkey.net/
-// @version      26.10.07.0003
+// @version      26.10.25.0003
 // @description  Get banner to each show you are behind on
 // @author       Stinolez
 // @match        https://anilist.co/home
@@ -32,6 +32,7 @@
                       , "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
                       , "PSYREN"
                       , "The World's Strongest Witch"
+                      , "Nia Liston: The Merciless Maiden"
                      ];
 
   // Setting first run with delay
