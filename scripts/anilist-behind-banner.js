@@ -32,7 +32,6 @@
                       , "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!"
                       , "PSYREN"
                       , "The World's Strongest Witch"
-                      , "Nia Liston: The Merciless Maiden"
                      ];
 
   // Setting first run with delay
